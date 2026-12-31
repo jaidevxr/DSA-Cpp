@@ -416,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1042-flower-planting-with-no-adjacent](https://github.com/jaidevxr/DSA-Cpp/tree/master/1042-flower-planting-with-no-adjacent) |
+| [1791-find-center-of-star-graph](https://github.com/jaidevxr/DSA-Cpp/tree/master/1791-find-center-of-star-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/jaidevxr/DSA-Cpp/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Dynamic Programming
 |  |
